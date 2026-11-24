@@ -44,4 +44,29 @@
     <string name="theme_system">Predefinito di sistema</string>
     <string name="theme_light">Modalità chiara</string>
     <string name="theme_dark">Modalità scura</string>
+
+    <string name="walkthrough_title">Tour dell\'app</string>
+    <string name="walkthrough_subtitle">Scopri come NailBiteBreaker ti aiuta a superare le abitudini</string>
+    <string name="walkthrough_hide">Nascondi</string>
+    <string name="walkthrough_show">Mostra tour</string>
+    <string name="walkthrough_step_format">Passaggio %1$d di %2$d</string>
+    <string name="walkthrough_prev">Precedente</string>
+    <string name="walkthrough_next">Avanti</string>
+    <string name="walkthrough_finish">Capito!</string>
+    <string name="walkthrough_step1_title">1. Registra impulsi e fattori scatenanti</string>
+    <string name="walkthrough_step1_subtitle">Identifica i modelli quando senti l\'impulso</string>
+    <string name="walkthrough_step1_desc">Seleziona il fattore scatenante e tocca "Sento l\'impulso!" per registrarlo e ricevere supporto.</string>
+    <string name="walkthrough_step1_action">Registra impulso</string>
+    <string name="walkthrough_step2_title">2. Strumenti di supporto e respirazione</string>
+    <string name="walkthrough_step2_subtitle">Supera gli impulsi con tecniche rilassanti</string>
+    <string name="walkthrough_step2_desc">Usa la respirazione 4-7-8 e gli esercizi di picchiettamento delle dita per calmare la tensione.</string>
+    <string name="walkthrough_step2_action">Prova respirazione</string>
+    <string name="walkthrough_step3_title">3. Giochi di distrazione</string>
+    <string name="walkthrough_step3_subtitle">Tieni occupate mani e mente</string>
+    <string name="walkthrough_step3_desc">Gioca a Memoria di schemi e Reattività per divertire la mente e deviare l\'abitudine.</string>
+    <string name="walkthrough_step3_action">Esplora giochi</string>
+    <string name="walkthrough_step4_title">4. Traccia serie e progressi</string>
+    <string name="walkthrough_step4_subtitle">Festeggia il tuo percorso libero da abitudini</string>
+    <string name="walkthrough_step4_desc">Monitora la tua serie quotidiana e le statistiche di riduzione degli impulsi nel tempo.</string>
+    <string name="walkthrough_step4_action">Vedi progressi</string>
 </resources>

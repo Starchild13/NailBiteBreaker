@@ -6,11 +6,17 @@ import androidx.compose.runtime.Composable
 fun HomeScreen(
     onNavigateToCoach: () -> Unit,
     onNavigateToBreathe: () -> Unit,
-    onNavigateToPaywall: () -> Unit
+    onNavigateToPaywall: () -> Unit,
+    onNavigateToTools: () -> Unit = {},
+    onNavigateToGames: () -> Unit = {},
+    onNavigateToProgress: () -> Unit = {}
 ) {
     com.nailbitebreaker.feature.home.HomeScreen(
         onNavigateToCoach = onNavigateToCoach,
         onNavigateToBreathe = onNavigateToBreathe,
-        onNavigateToPaywall = onNavigateToPaywall
+        onNavigateToPaywall = onNavigateToPaywall,
+        onNavigateToTools = onNavigateToTools,
+        onNavigateToGames = onNavigateToGames,
+        onNavigateToProgress = onNavigateToProgress
     )
 }

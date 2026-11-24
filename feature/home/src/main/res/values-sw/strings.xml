@@ -44,4 +44,29 @@
     <string name="theme_system">Chaguo-msingi la Mfumo</string>
     <string name="theme_light">Hali ya Nuru</string>
     <string name="theme_dark">Hali ya Giza</string>
+
+    <string name="walkthrough_title">Mwongozo wa Programu</string>
+    <string name="walkthrough_subtitle">Jifunze jinsi NailBiteBreaker inavyokusaidia kushinda tabia</string>
+    <string name="walkthrough_hide">Ficha</string>
+    <string name="walkthrough_show">Onyesha Mwongozo</string>
+    <string name="walkthrough_step_format">Hatua ya %1$d kati ya %2$d</string>
+    <string name="walkthrough_prev">Iliyopita</string>
+    <string name="walkthrough_next">Inayofuata</string>
+    <string name="walkthrough_finish">Nimeelewa!</string>
+    <string name="walkthrough_step1_title">1. Rekodi Hamu na Vichocheo</string>
+    <string name="walkthrough_step1_subtitle">Baini mienendo wakati hamu inapokea</string>
+    <string name="walkthrough_step1_desc">Chagua kichocheo chako na ubonyeze "Ninasikia Hamu!" kurekodi hamu na kupata msaada.</string>
+    <string name="walkthrough_step1_action">Rekodi Hamu</string>
+    <string name="walkthrough_step2_title">2. Zana za Kukabiliana na Kupumua</string>
+    <string name="walkthrough_step2_subtitle">Shinda hamu kwa mbinu za utulivu</string>
+    <string name="walkthrough_step2_desc">Tumia mazoezi ya kupumua 4-7-8 na kugonga vidole kutuliza mfumo wako wa neva.</string>
+    <string name="walkthrough_step2_action">Jaribu Kupumua</string>
+    <string name="walkthrough_step3_title">3. Michezo ya Kusumbua Akili</string>
+    <string name="walkthrough_step3_subtitle">Weka mikono na akili yako bize</string>
+    <string name="walkthrough_step3_desc">Cheza michezo ya kumbukumbu na kasi kuondoa hamu ya tabia.</string>
+    <string name="walkthrough_step3_action">Chunguza Michezo</string>
+    <string name="walkthrough_step4_title">4. Fuatilia Mfululizo na Maendeleo</string>
+    <string name="walkthrough_step4_subtitle">Sherehekea safari yako bila tabia</string>
+    <string name="walkthrough_step4_desc">Fuatilia mfululizo wako wa kila siku na takwimu za kupunguza hamu kwa muda.</string>
+    <string name="walkthrough_step4_action">Tazama Maendeleo</string>
 </resources>

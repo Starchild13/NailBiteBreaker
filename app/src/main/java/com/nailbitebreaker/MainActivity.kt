@@ -122,7 +122,10 @@ private fun AppNavHost(navController: NavController) {
             HomeScreen(
                 onNavigateToCoach = { navController.navigate(Screen.CopingTools.route) },
                 onNavigateToBreathe = { navController.navigate(Screen.Breathe.route) },
-                onNavigateToPaywall = { navController.navigate(Screen.Paywall.route) }
+                onNavigateToPaywall = { navController.navigate(Screen.Paywall.route) },
+                onNavigateToTools = { navController.navigate(Screen.CopingTools.route) },
+                onNavigateToGames = { navController.navigate(Screen.Games.route) },
+                onNavigateToProgress = { navController.navigate(Screen.Progress.route) }
             )
         }
         composable(Screen.Breathe.route) {

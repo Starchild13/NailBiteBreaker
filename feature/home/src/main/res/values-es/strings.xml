@@ -44,4 +44,29 @@
     <string name="theme_system">Predeterminado del sistema</string>
     <string name="theme_light">Modo claro</string>
     <string name="theme_dark">Modo oscuro</string>
+
+    <string name="walkthrough_title">Recorrido por la aplicación</string>
+    <string name="walkthrough_subtitle">Aprende cómo NailBiteBreaker te ayuda a superar hábitos</string>
+    <string name="walkthrough_hide">Ocultar</string>
+    <string name="walkthrough_show">Mostrar recorrido</string>
+    <string name="walkthrough_step_format">Paso %1$d de %2$d</string>
+    <string name="walkthrough_prev">Anterior</string>
+    <string name="walkthrough_next">Siguiente</string>
+    <string name="walkthrough_finish">¡Entendido!</string>
+    <string name="walkthrough_step1_title">1. Registrar impulsos y desencadenantes</string>
+    <string name="walkthrough_step1_subtitle">Identifica patrones cuando sientas ganas</string>
+    <string name="walkthrough_step1_desc">Selecciona tu desencadenante y toca "¡Siento la urgencia!" para registrar el impulso y recibir apoyo.</string>
+    <string name="walkthrough_step1_action">Registrar impulso</string>
+    <string name="walkthrough_step2_title">2. Herramientas de afrontamiento y respiración</string>
+    <string name="walkthrough_step2_subtitle">Supera los impulsos con técnicas relajantes</string>
+    <string name="walkthrough_step2_desc">Usa la respiración 4-7-8 guiada y ejercicios de golpeteo de dedos para calmar tu sistema nervioso.</string>
+    <string name="walkthrough_step2_action">Probar respiración</string>
+    <string name="walkthrough_step3_title">3. Juegos de distracción</string>
+    <string name="walkthrough_step3_subtitle">Mantén tus manos y mente ocupadas</string>
+    <string name="walkthrough_step3_desc">Juega a Memoria de patrones y Velocidad de reacción para reemplazar impulsos de hábitos.</string>
+    <string name="walkthrough_step3_action">Explorar juegos</string>
+    <string name="walkthrough_step4_title">4. Seguimiento de rachas y progreso</string>
+    <string name="walkthrough_step4_subtitle">Celebra tu camino sin hábitos</string>
+    <string name="walkthrough_step4_desc">Consulta tu racha diaria y estadísticas de reducción de impulsos a lo largo del tiempo.</string>
+    <string name="walkthrough_step4_action">Ver progreso</string>
 </resources>
