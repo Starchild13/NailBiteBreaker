@@ -1,0 +1,21 @@
+<resources>
+    <string name="progress_title">Fortschritt &amp; Verlauf</string>
+    <string name="habit_dashboard_title">Gewohnheits-Dashboard</string>
+    <string name="doing_amazing">Du machst das toll! 🌟</string>
+    <string name="day_streak">TAGE SERIE</string>
+    <string name="best">Beste</string>
+    <string name="today">Heute</string>
+    <string name="weekly_urges">Wöchentliche Dränge</string>
+    <string name="total_urges">Gesamte Dränge</string>
+    <string name="mastery">Meisterschaft</string>
+    <string name="daily_history">Täglicher Verlauf</string>
+    <string name="reset_history_message">Dadurch wird dein gesamter Verlauf gelöscht. Manchmal ist ein Neuanfang genau das Richtige! ✨</string>
+    <string name="progress_habit_history">Gewohnheitsverlauf</string>
+    <string name="progress_reset_data">Fortschrittsdaten zurücksetzen</string>
+    <string name="progress_start_fresh">Neu anfangen?</string>
+    <string name="progress_reset_message">Dadurch werden alle Serien, Drangprotokolle und der Verlauf zurückgesetzt.</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="reset">Zurücksetzen</string>
+    <string name="done">Fertig</string>
+    <string name="back">Zurück</string>
+</resources>

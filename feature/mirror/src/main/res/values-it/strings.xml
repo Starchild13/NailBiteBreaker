@@ -1,0 +1,21 @@
+<resources>
+    <string name="mirror_title">Specchio delle affermazioni</string>
+    <string name="mirror_subtitle_active">Specchio in diretta attivo • Registra e rivedi</string>
+    <string name="mirror_subtitle_simulated">Specchio di vetro simulato</string>
+    <string name="mirror_saved_clips_title">Clip di affermazioni salvate</string>
+    <string name="mirror_no_clips">Nessuna clip di affermazione ancora registrata.</string>
+    <string name="mirror_record_hint">Tocca \'Registra clip\' mentre reciti le affermazioni nello specchio per salvarle qui!</string>
+    <string name="mirror_reflect_title">Rifletti e registra affermazioni</string>
+    <string name="mirror_reflect_desc">Registrati mentre reciti le affermazioni per rivedere le clip e rafforzare la tua fiducia.</string>
+    <string name="mirror_turn_on_camera">Attiva fotocamera e microfono in diretta</string>
+    <string name="mirror_rewatching_clip">Visione della clip di affermazione</string>
+    <string name="mirror_affirmations">Affermazioni</string>
+    <string name="mirror_saved_clips">Clip salvate</string>
+    <string name="mirror_record">Registra</string>
+    <string name="mirror_stop">Ferma</string>
+    <string name="mirror_rewatch">Rivedi</string>
+    <string name="mirror_delete">Elimina</string>
+    <string name="mirror_close">Chiudi</string>
+    <string name="mirror_done">Fatto</string>
+    <string name="back">Indietro</string>
+</resources>

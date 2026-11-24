@@ -1,0 +1,21 @@
+<resources>
+    <string name="mirror_title">Espejo de afirmaciones</string>
+    <string name="mirror_subtitle_active">Espejo en vivo activo • Grabar y volver a ver</string>
+    <string name="mirror_subtitle_simulated">Espejo de cristal simulado</string>
+    <string name="mirror_saved_clips_title">Clips de afirmaciones guardados</string>
+    <string name="mirror_no_clips">Aún no hay clips de afirmaciones grabados.</string>
+    <string name="mirror_record_hint">¡Toca \'Grabar clip\' mientras recitas afirmaciones en el espejo para guardarlos aquí!</string>
+    <string name="mirror_reflect_title">Reflexionar y grabar afirmaciones</string>
+    <string name="mirror_reflect_desc">Grábate recitando afirmaciones para volver a ver los clips y fortalecer tu confianza.</string>
+    <string name="mirror_turn_on_camera">Activar cámara y micrófono en vivo</string>
+    <string name="mirror_rewatching_clip">Volviendo a ver clip de afirmación</string>
+    <string name="mirror_affirmations">Afirmaciones</string>
+    <string name="mirror_saved_clips">Clips guardados</string>
+    <string name="mirror_record">Grabar</string>
+    <string name="mirror_stop">Detener</string>
+    <string name="mirror_rewatch">Volver a ver</string>
+    <string name="mirror_delete">Eliminar</string>
+    <string name="mirror_close">Cerrar</string>
+    <string name="mirror_done">Listo</string>
+    <string name="back">Volver</string>
+</resources>

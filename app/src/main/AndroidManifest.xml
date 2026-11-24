@@ -1,10 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-sdk tools:overrideLibrary="androidx.xr.compose.material3, androidx.xr.compose, androidx.xr.scenecore, androidx.xr.runtime, androidx.xr.runtime.openxr, androidx.xr.scenecore.impl" />
 
     <!-- Vibration permission: used when the user taps the urge button for haptic feedback. -->
     <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Camera permission: used for affirmation mirror and exercise features -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Audio permission: used for recording sound during affirmation clip recording -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Audio settings permission: used for audio routing and volume configuration -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+
+    <!-- Media permissions for reading audio and video files (Android 13+ / API 33+) -->
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <!-- Legacy storage permissions for accessing/saving media on older Android versions -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
     <!-- Required for RevenueCat ad attribution on Android 13+ -->
     <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.front" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
 
     <!-- Declare XR support. Setting required to false ensures the app still works on phones. -->
     <uses-feature android:name="android.software.xr.immersive" android:required="false" />

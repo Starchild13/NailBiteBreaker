@@ -1,0 +1,21 @@
+<resources>
+    <string name="progress_title">Maendeleo na Historia</string>
+    <string name="habit_dashboard_title">Dashibodi ya Tabia</string>
+    <string name="doing_amazing">Unafanya vizuri sana! 🌟</string>
+    <string name="day_streak">MFULULIZO WA SIKU</string>
+    <string name="best">Bora</string>
+    <string name="today">Leo</string>
+    <string name="weekly_urges">Hamu za Wiki</string>
+    <string name="total_urges">Jumla ya Hamu</string>
+    <string name="mastery">Uhodari</string>
+    <string name="daily_history">Historia ya Kila Siku</string>
+    <string name="reset_history_message">Hii itaondoa historia yako wote. Wakati mwingine mwanzo mpya ndio unaohitajika! ✨</string>
+    <string name="progress_habit_history">Historia ya Tabia</string>
+    <string name="progress_reset_data">Weka Upya Data ya Maendeleo</string>
+    <string name="progress_start_fresh">Anzisha Upya?</string>
+    <string name="progress_reset_message">Hii itaweka upya mfululizo wako wote, kumbukumbu za hamu na historia.</string>
+    <string name="cancel">Ghairi</string>
+    <string name="reset">Weka Upya</string>
+    <string name="done">Imekamilika</string>
+    <string name="back">Rudi</string>
+</resources>

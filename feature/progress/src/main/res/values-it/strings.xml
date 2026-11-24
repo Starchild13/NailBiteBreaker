@@ -1,0 +1,21 @@
+<resources>
+    <string name="progress_title">Progressione e cronologia</string>
+    <string name="habit_dashboard_title">Dashboard abitudini</string>
+    <string name="doing_amazing">Stai andando benissimo! 🌟</string>
+    <string name="day_streak">SERIE DI GIORNI</string>
+    <string name="best">Migliore</string>
+    <string name="today">Oggi</string>
+    <string name="weekly_urges">Impulsi settimanali</string>
+    <string name="total_urges">Impulsi totali</string>
+    <string name="mastery">Maestria</string>
+    <string name="daily_history">Cronologia giornaliera</string>
+    <string name="reset_history_message">Questo cancellerà tutta la tua cronologia. A volte un nuovo inizio è proprio quello che ci vuole! ✨</string>
+    <string name="progress_habit_history">Cronologia abitudini</string>
+    <string name="progress_reset_data">Ripristina dati di progresso</string>
+    <string name="progress_start_fresh">Ricominciare da capo?</string>
+    <string name="progress_reset_message">Questo ripristinerà tutte le serie, i log degli urges e la cronologia.</string>
+    <string name="cancel">Annulla</string>
+    <string name="reset">Ripristina</string>
+    <string name="done">Fatto</string>
+    <string name="back">Indietro</string>
+</resources>

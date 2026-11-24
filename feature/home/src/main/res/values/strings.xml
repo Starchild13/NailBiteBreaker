@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">NailBiteBreaker</string>
+    <string name="bb_home_subtitle">Your habit coach is ready 💪</string>
+    <string name="streak_format">%d day streak</string>
+    <string name="bb_streak_details" formatted="false">Best: %d days  ·  Today: %d urges</string>
+    <string name="bb_triggers_title">What\'s triggering you?</string>
+    <string name="trigger_work_stress">Work Stress</string>
+    <string name="trigger_boredom">Boredom</string>
+    <string name="trigger_watching_tv">Watching TV</string>
+    <string name="trigger_anxious">Anxious</string>
+    <string name="trigger_tired">Tired</string>
+    <string name="trigger_other">Other</string>
+    <string name="bb_urge_button_text">I Feel\nthe Urge!</string>
+    <string name="urge_logged">✅ Urge logged! Opening coach…</string>
+    <string name="bb_breathing_button">🌬️  Try Breathing Exercise</string>
+    <string name="bb_support_app">Support the App</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_coach">Coach</string>
+    <string name="nav_progress">Progress</string>
+    <string name="language">Language</string>
+    <string name="select_language">Select Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_german">Deutsch</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_italian">Italiano</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_swahili">Kiswahili</string>
+    <string name="bb_back_to_home">Back to Home</string>
+    <string name="last_score">Last Score</string>
+    <string name="high_score">High Score</string>
+    <string name="total_plays">Total Plays</string>
+    <string name="recent_game_history">Recent Game History</string>
+    <string name="no_games_played">No games played yet. Give it a try!</string>
+    <string name="show_less">Show Less</string>
+    <string name="show_all">Show All (%d)</string>
+    <string name="game_scores_history">Game Scores &amp; History</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="theme">Theme</string>
+    <string name="select_theme">Select Theme</string>
+    <string name="theme_system">System Default</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_dark">Dark Mode</string>
+</resources>

@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">NailBiteBreaker</string>
+    <string name="bb_home_subtitle">Il tuo coach di abitudini è pronto 💪</string>
+    <string name="streak_format">%d giorni di serie</string>
+    <string name="bb_streak_details" formatted="false">Migliore: %d giorni  ·  Oggi: %d impulsi</string>
+    <string name="bb_triggers_title">Cosa ti scatena?</string>
+    <string name="trigger_work_stress">Stress da lavoro</string>
+    <string name="trigger_boredom">Noia</string>
+    <string name="trigger_watching_tv">Guardare la TV</string>
+    <string name="trigger_anxious">Ansioso</string>
+    <string name="trigger_tired">Stanco</string>
+    <string name="trigger_other">Altro</string>
+    <string name="bb_urge_button_text">Sento\nl\'impulso!</string>
+    <string name="urge_logged">✅ Impulso registrato! Apertura del coach…</string>
+    <string name="bb_breathing_button">🌬️  Prova l\'esercizio di respirazione</string>
+    <string name="bb_support_app">Supporta l\'app</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_tools">Strumenti</string>
+    <string name="nav_games">Giochi</string>
+    <string name="nav_coach">Coach</string>
+    <string name="nav_progress">Progresso</string>
+    <string name="language">Lingua</string>
+    <string name="select_language">Seleziona lingua</string>
+    <string name="lang_english">English</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_german">Deutsch</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_italian">Italiano</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_swahili">Kiswahili</string>
+    <string name="bb_back_to_home">Torna alla Home</string>
+    <string name="last_score">Ultimo punteggio</string>
+    <string name="high_score">Punteggio massimo</string>
+    <string name="total_plays">Partite totali</string>
+    <string name="recent_game_history">Cronologia giochi recenti</string>
+    <string name="no_games_played">Nessun gioco giocato ancora.</string>
+    <string name="show_less">Mostra meno</string>
+    <string name="show_all">Mostra tutto (%d)</string>
+    <string name="game_scores_history">Punteggi e cronologia</string>
+    <string name="close">Chiudi</string>
+    <string name="cancel">Annulla</string>
+    <string name="theme">Tema</string>
+    <string name="select_theme">Seleziona tema</string>
+    <string name="theme_system">Predefinito di sistema</string>
+    <string name="theme_light">Modalità chiara</string>
+    <string name="theme_dark">Modalità scura</string>
+</resources>

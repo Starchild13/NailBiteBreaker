@@ -1,0 +1,21 @@
+<resources>
+    <string name="progress_title">Progreso e historial</string>
+    <string name="habit_dashboard_title">Panel de hábitos</string>
+    <string name="doing_amazing">¡Lo estás haciendo genial! 🌟</string>
+    <string name="day_streak">DÍAS DE RACHA</string>
+    <string name="best">Mejor</string>
+    <string name="today">Hoy</string>
+    <string name="weekly_urges">Urgencias semanales</string>
+    <string name="total_urges">Urgencias totales</string>
+    <string name="mastery">Maestría</string>
+    <string name="daily_history">Historial diario</string>
+    <string name="reset_history_message">Esto borrará todo tu historial. ¡A veces un comienzo limpio es exactamente lo que se necesita! ✨</string>
+    <string name="progress_habit_history">Historial de hábitos</string>
+    <string name="progress_reset_data">Restablecer datos de progreso</string>
+    <string name="progress_start_fresh">¿Empezar de nuevo?</string>
+    <string name="progress_reset_message">Esto restablecerá todas tus rachas, registros de urgencia e historial.</string>
+    <string name="cancel">Cancelar</string>
+    <string name="reset">Restablecer</string>
+    <string name="done">Listo</string>
+    <string name="back">Volver</string>
+</resources>

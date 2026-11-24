@@ -1,0 +1,21 @@
+<resources>
+    <string name="mirror_title">Affirmation Mirror</string>
+    <string name="mirror_subtitle_active">Live Mirror active • Record &amp; Rewatch</string>
+    <string name="mirror_subtitle_simulated">Simulated Glass Mirror</string>
+    <string name="mirror_saved_clips_title">Saved Affirmation Clips</string>
+    <string name="mirror_no_clips">No recorded affirmation clips yet.</string>
+    <string name="mirror_record_hint">Tap \'Record Clip\' while reciting affirmations in the mirror to save them here!</string>
+    <string name="mirror_reflect_title">Reflect &amp; Record Affirmations</string>
+    <string name="mirror_reflect_desc">Record yourself reciting affirmations to rewatch clips and strengthen your confidence.</string>
+    <string name="mirror_turn_on_camera">Turn On Live Camera &amp; Mic</string>
+    <string name="mirror_rewatching_clip">Rewatching Affirmation Clip</string>
+    <string name="mirror_affirmations">Affirmations</string>
+    <string name="mirror_saved_clips">Saved Clips</string>
+    <string name="mirror_record">Record</string>
+    <string name="mirror_stop">Stop</string>
+    <string name="mirror_rewatch">Rewatch</string>
+    <string name="mirror_delete">Delete</string>
+    <string name="mirror_close">Close</string>
+    <string name="mirror_done">Done</string>
+    <string name="back">Back</string>
+</resources>

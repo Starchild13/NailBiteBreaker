@@ -1,0 +1,21 @@
+<resources>
+    <string name="progress_title">التقدم والسجل</string>
+    <string name="habit_dashboard_title">لوحة تحكم العادات</string>
+    <string name="doing_amazing">أنت تقوم بعمل رائع! 🌟</string>
+    <string name="day_streak">سلسلة أيام</string>
+    <string name="best">الأفضل</string>
+    <string name="today">اليوم</string>
+    <string name="weekly_urges">الرغبات الأسبوعية</string>
+    <string name="total_urges">إجمالي الرغبات</string>
+    <string name="mastery">الإتقان</string>
+    <string name="daily_history">السجل اليومي</string>
+    <string name="reset_history_message">سيؤدي هذا إلى مسح كل السجل الخاص بك. في بعض الأحيان تكون البداية الجديدة هي ما تحتاجه تماماً! ✨</string>
+    <string name="progress_habit_history">سجل العادات</string>
+    <string name="progress_reset_data">إعادة تعيين بيانات التقدم</string>
+    <string name="progress_start_fresh">البدء من جديد؟</string>
+    <string name="progress_reset_message">سيؤدي هذا إلى إعادة تعيين جميع سلاسلك وسجلات الرغبات والسجل. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="cancel">إلغاء</string>
+    <string name="reset">إعادة تعيين</string>
+    <string name="done">تم</string>
+    <string name="back">رجوع</string>
+</resources>

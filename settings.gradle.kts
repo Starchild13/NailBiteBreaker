@@ -21,3 +21,11 @@ dependencyResolutionManagement {
 
 rootProject.name = "NailBiteBreaker"
 include(":app")
+include(":core:model")
+include(":core:database")
+include(":core:data")
+include(":feature:home")
+include(":feature:exercise")
+include(":feature:progress")
+include(":feature:social")
+include(":feature:mirror")

@@ -1,0 +1,21 @@
+<resources>
+    <string name="mirror_title">Kioo cha Uthibitisho</string>
+    <string name="mirror_subtitle_active">Kioo Hai kiko hai • Rekodi na Tazama Tena</string>
+    <string name="mirror_subtitle_simulated">Kioo cha Kioo Kilichosawazishwa</string>
+    <string name="mirror_saved_clips_title">Klipu za Uthibitisho Zilizohifadhiwa</string>
+    <string name="mirror_no_clips">Bado hakuna klipu za uthibitisho zilizorekodiwa.</string>
+    <string name="mirror_record_hint">Gonga \'Rekodi Klipu\' unaposoma uthibitisho kwenye kioo ili kuzihifadhi hapa!</string>
+    <string name="mirror_reflect_title">Tafakari na Urekodi Uthibitisho</string>
+    <string name="mirror_reflect_desc">Jirekodi ukisoma uthibitisho ili kutazama tena klipu na kuimarisha kujiamini kwako.</string>
+    <string name="mirror_turn_on_camera">Washa Kamera na Kipaza Sauti Hai</string>
+    <string name="mirror_rewatching_clip">Kutazama Tena Klipu ya Uthibitisho</string>
+    <string name="mirror_affirmations">Uthibitisho</string>
+    <string name="mirror_saved_clips">Klipu Zilizohifadhiwa</string>
+    <string name="mirror_record">Rekodi</string>
+    <string name="mirror_stop">Simamisha</string>
+    <string name="mirror_rewatch">Tazama Tena</string>
+    <string name="mirror_delete">Futa</string>
+    <string name="mirror_close">Funga</string>
+    <string name="mirror_done">Imekamilika</string>
+    <string name="back">Rudi</string>
+</resources>

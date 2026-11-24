@@ -1,11 +1,13 @@
 package com.nailbitebreaker.agents
 
+import com.nailbitebreaker.core.data.CoachingAgent
+import com.nailbitebreaker.core.model.AgentEvent
+import com.nailbitebreaker.core.model.CoachingState
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.advanceUntilIdle
 import kotlinx.coroutines.test.runTest
-import kotlinx.coroutines.yield
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull

@@ -1,0 +1,21 @@
+<resources>
+    <string name="mirror_title">Bestätigungsspiegel</string>
+    <string name="mirror_subtitle_active">Live-Spiegel aktiv • Aufnehmen &amp; Ansehen</string>
+    <string name="mirror_subtitle_simulated">Simulierter Glasspiegel</string>
+    <string name="mirror_saved_clips_title">Gespeicherte Bestätigungsclips</string>
+    <string name="mirror_no_clips">Noch keine aufgenommenen Bestätigungsclips.</string>
+    <string name="mirror_record_hint">Tippe auf \'Clip aufnehmen\', um deine Bestätigungen hier zu speichern!</string>
+    <string name="mirror_reflect_title">Bestätigungen reflektieren &amp; aufnehmen</string>
+    <string name="mirror_reflect_desc">Nimm dich selbst auf, um deine Clips anzusehen und dein Selbstvertrauen zu stärken.</string>
+    <string name="mirror_turn_on_camera">Live-Kamera &amp; Mikrofon einschalten</string>
+    <string name="mirror_rewatching_clip">Bestätigungsclip erneut ansehen</string>
+    <string name="mirror_affirmations">Bestätigungen</string>
+    <string name="mirror_saved_clips">Gespeicherte Clips</string>
+    <string name="mirror_record">Aufnehmen</string>
+    <string name="mirror_stop">Stopp</string>
+    <string name="mirror_rewatch">Erneut ansehen</string>
+    <string name="mirror_delete">Löschen</string>
+    <string name="mirror_close">Schließen</string>
+    <string name="mirror_done">Fertig</string>
+    <string name="back">Zurück</string>
+</resources>

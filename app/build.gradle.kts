@@ -67,7 +67,17 @@ android {
 }
 
 dependencies {
+    implementation(project(":core:model"))
+    implementation(project(":core:database"))
+    implementation(project(":core:data"))
+    implementation(project(":feature:home"))
+    implementation(project(":feature:exercise"))
+    implementation(project(":feature:progress"))
+    implementation(project(":feature:social"))
+    implementation(project(":feature:mirror"))
+
     implementation(libs.androidx.core.ktx)
+    implementation("androidx.appcompat:appcompat:1.8.0")
     implementation(libs.androidx.core.splashscreen)
     implementation(libs.androidx.activity.compose)
     implementation(libs.lifecycle.runtime.ktx)
@@ -116,6 +126,12 @@ dependencies {
     implementation(libs.revenuecat.purchases.ui)
     implementation(libs.revenuecat.purchases.admob)
     implementation(libs.play.services.ads)
+
+    // CameraX
+    implementation(libs.camera.camera2)
+    implementation(libs.camera.lifecycle)
+    implementation(libs.camera.view)
+    implementation(libs.camera.video)
 
     // Testing
     testImplementation(libs.junit)

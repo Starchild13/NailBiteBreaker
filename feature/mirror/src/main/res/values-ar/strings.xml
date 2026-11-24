@@ -1,0 +1,21 @@
+<resources>
+    <string name="mirror_title">مرآة التأكيد</string>
+    <string name="mirror_subtitle_active">المرآة المباشرة نشطة • تسجيل وإعادة مشاهدة</string>
+    <string name="mirror_subtitle_simulated">مرآة زجاجية محاكاة</string>
+    <string name="mirror_saved_clips_title">مقاطع التأكيدات المحفوظة</string>
+    <string name="mirror_no_clips">لا توجد مقاطع تأكيد مسجلة بعد.</string>
+    <string name="mirror_record_hint">انقر على \'تسجيل المقطع\' أثناء قراءة التأكيدات في المرآة لحفظها هنا!</string>
+    <string name="mirror_reflect_title">التأمل وتسجيل التأكيدات</string>
+    <string name="mirror_reflect_desc">سجل نفسك وأنت تردد التأكيدات لإعادة مشاهدة المقاطع وتعزيز ثقتك بنفسك.</string>
+    <string name="mirror_turn_on_camera">تشغيل الكاميرا المباشرة والميكروفون</string>
+    <string name="mirror_rewatching_clip">إعادة مشاهدة مقطع التأكيد</string>
+    <string name="mirror_affirmations">التأكيدات</string>
+    <string name="mirror_saved_clips">المقاطع المحفوظة</string>
+    <string name="mirror_record">تسجيل</string>
+    <string name="mirror_stop">إيقاف</string>
+    <string name="mirror_rewatch">إعادة المشاهدة</string>
+    <string name="mirror_delete">حذف</string>
+    <string name="mirror_close">إغلاق</string>
+    <string name="mirror_done">تم</string>
+    <string name="back">رجوع</string>
+</resources>

@@ -1,0 +1,21 @@
+<resources>
+    <string name="progress_title">Progrès et historique</string>
+    <string name="habit_dashboard_title">Tableau de bord des habitudes</string>
+    <string name="doing_amazing">Vous faites un travail formidable ! 🌟</string>
+    <string name="day_streak">SÉRIE DE JOURS</string>
+    <string name="best">Meilleur</string>
+    <string name="today">Aujourd\'hui</string>
+    <string name="weekly_urges">Envies hebdomadaires</string>
+    <string name="total_urges">Total des envies</string>
+    <string name="mastery">Maîtrise</string>
+    <string name="daily_history">Historique quotidien</string>
+    <string name="reset_history_message">Cela effacera tout votre historique. Parfois, un nouveau départ est exactement ce qu\'il faut ! ✨</string>
+    <string name="progress_habit_history">Historique des habitudes</string>
+    <string name="progress_reset_data">Réinitialiser les données de progrès</string>
+    <string name="progress_start_fresh">Recommencer à zéro ?</string>
+    <string name="progress_reset_message">Cela réinitialisera toutes vos séries, journaux d\'urgences et votre historique.</string>
+    <string name="cancel">Annuler</string>
+    <string name="reset">Réinitialiser</string>
+    <string name="done">Terminé</string>
+    <string name="back">Retour</string>
+</resources>

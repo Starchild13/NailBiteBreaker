@@ -77,7 +77,7 @@ fun TipJarScreen(
         ) {
             Icon(
                 imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                contentDescription = "Back"
+                contentDescription = androidx.compose.ui.res.stringResource(com.nailbitebreaker.R.string.back)
             )
         }
     }

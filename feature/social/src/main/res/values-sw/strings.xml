@@ -1,0 +1,9 @@
+<resources>
+    <string name="social_chat_title">Rafiki wa Usaidizi wa AI</string>
+    <string name="supportive_friend">Rafiki wa Usaidizi</string>
+    <string name="typing">Inaandika…</string>
+    <string name="online">Yuko Mtandaoni</string>
+    <string name="social_chat_hint">Zungumza nami…</string>
+    <string name="close">Funga</string>
+    <string name="back">Rudi</string>
+</resources>

@@ -1,7 +1,9 @@
 package com.nailbitebreaker.agents
 
-import com.nailbitebreaker.data.HabitRepository
-import com.nailbitebreaker.data.UrgEvent
+import com.nailbitebreaker.core.data.HabitRepository
+import com.nailbitebreaker.core.data.ProgressAgent
+import com.nailbitebreaker.core.model.AgentEvent
+import com.nailbitebreaker.core.model.UrgEvent
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.test.TestScope
@@ -10,8 +12,6 @@ import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Before
 import org.junit.Test
-import org.mockito.Mockito.`when`
-import org.mockito.kotlin.any
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.whenever
 

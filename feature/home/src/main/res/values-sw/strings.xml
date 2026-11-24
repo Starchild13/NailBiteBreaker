@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">NailBiteBreaker</string>
+    <string name="bb_home_subtitle">Kocha wako wa tabia yuko tayari 💪</string>
+    <string name="streak_format">mfululizo wa siku %d</string>
+    <string name="bb_streak_details" formatted="false">Bora: siku %d  ·  Leo: hamu %d</string>
+    <string name="bb_triggers_title">Nini kinakuchochea?</string>
+    <string name="trigger_work_stress">Msongo wa Kazi</string>
+    <string name="trigger_boredom">Uchovu</string>
+    <string name="trigger_watching_tv">Kutazama TV</string>
+    <string name="trigger_anxious">Wasiwasi</string>
+    <string name="trigger_tired">Uchovu wa mwili</string>
+    <string name="trigger_other">Nyingine</string>
+    <string name="bb_urge_button_text">Ninasikia\nHamu!</string>
+    <string name="urge_logged">✅ Hamu imerekodiwa! Inafungua kocha…</string>
+    <string name="bb_breathing_button">🌬️  Jaribu Zoezi la Kupumua</string>
+    <string name="bb_support_app">Saidia Programu</string>
+    <string name="nav_home">Nyumbani</string>
+    <string name="nav_tools">Zana</string>
+    <string name="nav_games">Michezo</string>
+    <string name="nav_coach">Kocha</string>
+    <string name="nav_progress">Maendeleo</string>
+    <string name="language">Lugha</string>
+    <string name="select_language">Chagua Lugha</string>
+    <string name="lang_english">English</string>
+    <string name="lang_french">Français</string>
+    <string name="lang_german">Deutsch</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_italian">Italiano</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_swahili">Kiswahili</string>
+    <string name="bb_back_to_home">Rudi Nyumbani</string>
+    <string name="last_score">Alama ya Mwisho</string>
+    <string name="high_score">Alama ya Juu</string>
+    <string name="total_plays">Michezo Yote</string>
+    <string name="recent_game_history">Historia ya Hivi Karibuni</string>
+    <string name="no_games_played">Haujacheza mchezo wowote bado.</string>
+    <string name="show_less">Onyesha Chache</string>
+    <string name="show_all">Onyesha Zote (%d)</string>
+    <string name="game_scores_history">Alama na Historia</string>
+    <string name="close">Funga</string>
+    <string name="cancel">Ghairi</string>
+    <string name="theme">Mandhari</string>
+    <string name="select_theme">Chagua Mandhari</string>
+    <string name="theme_system">Chaguo-msingi la Mfumo</string>
+    <string name="theme_light">Hali ya Nuru</string>
+    <string name="theme_dark">Hali ya Giza</string>
+</resources>
