@@ -15,11 +15,11 @@
       </SelectionState>
       <SelectionState runConfigName="androidTest">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-11-21T06:16:38.664602Z">
+        <DropdownSelection timestamp="2026-11-26T11:59:58.102735Z">
           <Target type="DEFAULT_BOOT">
-            <template>
-              <DeviceId pluginId="FirebaseDirectAccess" type="TEMPLATE" identifier="model_id=frankel/36" />
-            </template>
+            <handle>
+              <DeviceId pluginId="LocalEmulator" identifier="path=/Users/jessicarandall/.android/avd/Medium_Desktop.avd" />
+            </handle>
           </Target>
         </DropdownSelection>
         <DialogSelection />
@@ -37,10 +37,10 @@
       </SelectionState>
       <SelectionState runConfigName="main">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-11-24T08:36:28.062794Z">
+        <DropdownSelection timestamp="2026-11-24T16:18:46.413583Z">
           <Target type="DEFAULT_BOOT">
             <handle>
-              <DeviceId pluginId="LocalEmulator" identifier="path=/Users/jessicarandall/.android/avd/Pixel_7_API_33.avd" />
+              <DeviceId pluginId="Wireless" identifier="serviceName=adb-R5CW33AR77D-OuSuYB" />
             </handle>
           </Target>
         </DropdownSelection>

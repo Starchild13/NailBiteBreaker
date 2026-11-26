@@ -18,4 +18,19 @@
     <string name="mirror_close">Funga</string>
     <string name="mirror_done">Imekamilika</string>
     <string name="back">Rudi</string>
+    <string name="mirror_reset_filters">Weka upya vichungi</string>
+    <string name="mirror_enable_camera">Washa Kioo cha Kamera</string>
+    <string name="mirror_read_aloud">Soma Uthibitisho kwa Sauti</string>
+    <string name="mirror_favorite">Uthibitisho Unaopenda</string>
+    <string name="mirror_shuffle">Changanya</string>
+    <string name="mirror_prev">Uthibitisho uliopita</string>
+    <string name="mirror_next">Uthibitisho unaofuata</string>
+    <string name="mirror_auto_play">Geuza Uchezaji Otomatiki</string>
+    <string name="mirror_live_camera">Geuza Kamera ya Moja kwa Moja</string>
+    <string name="mirror_glow_lighting">Taa ya Mwangaza wa Kioo</string>
+    <string name="mirror_saved_library">Maktaba ya Sehemu Zilizohifadhiwa</string>
+    <string name="mirror_rewatch_clip">Tazama Tena Sehemu</string>
+    <string name="mirror_delete_clip">Futa Sehemu</string>
+    <string name="mirror_camera_on">Kamera Imewashwa</string>
+    <string name="mirror_camera_off">Kamera Imezimwa</string>
 </resources>

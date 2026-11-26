@@ -60,4 +60,8 @@
     <string name="tool_mirror_desc">Selbstmitgefühlsübung mit Echtzeit-Kamerareflexion.</string>
     <string name="close">Schließen</string>
     <string name="back">Zurück</string>
+    <string name="finger_switch_set">Übungssatz wechseln</string>
+    <string name="finger_selected">Ausgewählt</string>
+    <string name="finger_camera_error">Kamerafehler</string>
+    <string name="finger_camera_required">Kamera erforderlich</string>
 </resources>

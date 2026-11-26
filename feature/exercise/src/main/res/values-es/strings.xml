@@ -60,4 +60,8 @@
     <string name="tool_mirror_desc">Ejercicio de autocompasión con reflexión de cámara en tiempo real.</string>
     <string name="close">Cerrar</string>
     <string name="back">Volver</string>
+    <string name="finger_switch_set">Cambiar conjunto de ejercicios</string>
+    <string name="finger_selected">Seleccionado</string>
+    <string name="finger_camera_error">Error de cámara</string>
+    <string name="finger_camera_required">Cámara requerida</string>
 </resources>

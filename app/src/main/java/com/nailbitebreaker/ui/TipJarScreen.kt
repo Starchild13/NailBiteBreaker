@@ -3,6 +3,7 @@ package com.nailbitebreaker.ui
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.Icon
@@ -73,7 +74,9 @@ fun TipJarScreen(
 
         IconButton(
             onClick = onBack,
-            modifier = Modifier.padding(16.dp)
+            modifier = Modifier
+                .statusBarsPadding()
+                .padding(16.dp)
         ) {
             Icon(
                 imageVector = Icons.AutoMirrored.Filled.ArrowBack,

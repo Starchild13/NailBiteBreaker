@@ -60,4 +60,8 @@
     <string name="tool_mirror_desc">Zoezi la huruma binafsi na taswira ya kamera.</string>
     <string name="close">Funga</string>
     <string name="back">Rudi</string>
+    <string name="finger_switch_set">Badilisha Seti ya Mazoezi</string>
+    <string name="finger_selected">Imeteuliwa</string>
+    <string name="finger_camera_error">Hitilafu ya Kamera</string>
+    <string name="finger_camera_required">Kamera Inahitajika</string>
 </resources>

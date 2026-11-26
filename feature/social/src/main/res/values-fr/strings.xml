@@ -6,4 +6,5 @@
     <string name="social_chat_hint">Parlez-moi…</string>
     <string name="close">Fermer</string>
     <string name="back">Retour</string>
+    <string name="social_send">Envoyer</string>
 </resources>

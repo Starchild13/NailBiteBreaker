@@ -19,10 +19,10 @@ class HomeScreenTest {
 
     @Test
     fun homeScreen_clickingUrgeButton_navigatesToCoach() {
-        // Tapping the "I Feel the Urge!" button should navigate to Coaching screen
+        // Tapping the "I Feel the Urge!" button should navigate to Coping Tools screen
         composeTestRule.onNodeWithText("I Feel\nthe Urge!").performClick()
         
-        // Check if we are on the coaching session screen
-        composeTestRule.onNodeWithText("Coaching Session").assertExists()
+        // Check if we are on the coping tools screen
+        composeTestRule.onNodeWithText("Coping Tools").assertExists()
     }
 }

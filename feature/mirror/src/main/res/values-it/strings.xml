@@ -18,4 +18,19 @@
     <string name="mirror_close">Chiudi</string>
     <string name="mirror_done">Fatto</string>
     <string name="back">Indietro</string>
+    <string name="mirror_reset_filters">Ripristina filtri</string>
+    <string name="mirror_enable_camera">Abilita specchio fotocamera</string>
+    <string name="mirror_read_aloud">Leggi affermazione ad alta voce</string>
+    <string name="mirror_favorite">Affermazione preferita</string>
+    <string name="mirror_shuffle">Casuale</string>
+    <string name="mirror_prev">Affermazione precedente</string>
+    <string name="mirror_next">Affermazione successiva</string>
+    <string name="mirror_auto_play">Attiva/disattiva riproduzione automatica</string>
+    <string name="mirror_live_camera">Attiva/disattiva fotocamera dal vivo</string>
+    <string name="mirror_glow_lighting">Illuminazione brillante dello specchio</string>
+    <string name="mirror_saved_library">Libreria clip salvate</string>
+    <string name="mirror_rewatch_clip">Riguarda clip</string>
+    <string name="mirror_delete_clip">Elimina clip</string>
+    <string name="mirror_camera_on">Fotocamera accesa</string>
+    <string name="mirror_camera_off">Fotocamera spenta</string>
 </resources>

@@ -60,4 +60,8 @@
     <string name="tool_mirror_desc">Exercice d\'auto-compassion avec réflexion de caméra en temps réel.</string>
     <string name="close">Fermer</string>
     <string name="back">Retour</string>
+    <string name="finger_switch_set">Changer de série d\'exercices</string>
+    <string name="finger_selected">Sélectionné</string>
+    <string name="finger_camera_error">Erreur de caméra</string>
+    <string name="finger_camera_required">Caméra requise</string>
 </resources>
