@@ -3,6 +3,7 @@
 
 [versions]
 agp                = "9.5.2"
+appcompat = "1.8.0"
 kotlin             = "2.4.21"
 ksp                = "2.3.14"
 compose-bom        = "2024.12.01"
@@ -31,6 +32,7 @@ camerax            = "1.7.0"
 
 
 [libraries]
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
 androidx-core-ktx           = { group = "androidx.core",            name = "core-ktx",                   version.ref = "core-ktx"           }
 androidx-core-splashscreen  = { group = "androidx.core",            name = "core-splashscreen",          version.ref = "core-splashscreen"  }
 androidx-activity-compose   = { group = "androidx.activity",        name = "activity-compose",            version.ref = "activity-compose"   }

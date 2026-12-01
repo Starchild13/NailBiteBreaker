@@ -13,8 +13,8 @@ android {
         applicationId = "com.nailbitebreaker"
         minSdk        = 26
         targetSdk     = 37
-        versionCode   = 12
-        versionName   = "1.0.12"
+        versionCode   = 14
+        versionName   = "1.0.14"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables { useSupportLibrary = true }
@@ -53,16 +53,16 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
-    kotlin {
-        compilerOptions {
-            jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
-        }
-    }
-
     buildFeatures { compose = true }
 
     packaging {
         resources { excludes += "/META-INF/{AL2.0,LGPL2.1}" }
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
     }
 }
 
@@ -77,7 +77,7 @@ dependencies {
     implementation(project(":feature:mirror"))
 
     implementation(libs.androidx.core.ktx)
-    implementation("androidx.appcompat:appcompat:1.8.0")
+    implementation(libs.androidx.appcompat)
     implementation(libs.androidx.core.splashscreen)
     implementation(libs.androidx.activity.compose)
     implementation(libs.lifecycle.runtime.ktx)

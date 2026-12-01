@@ -12,9 +12,9 @@ NailBiteBreaker is designed with privacy at its core:
 
 ## 2. Permissions & Device Hardware Usage
 NailBiteBreaker requests minimal system permissions strictly required for app functionality and interactive features:
-*   **CAMERA (`android.permission.CAMERA`)**: Used locally for the interactive mirror redirection and motor exercise features. Camera frames are processed in real-time on-device and are never recorded, transmitted, or uploaded.
+*   **CAMERA (`android.permission.CAMERA`)**: Used locally for the interactive mirror redirection and motor exercise features. Camera frames are processed in real-time on-device and are never uploaded.
 *   **MICROPHONE & AUDIO (`android.permission.RECORD_AUDIO`, `MODIFY_AUDIO_SETTINGS`)**: Used locally when recording affirmation clips or audio feedback during coping exercises. Audio recordings are stored locally on your device.
-*   **STORAGE & MEDIA (`READ_MEDIA_AUDIO`, `READ_MEDIA_VIDEO`, `READ_MEDIA_IMAGES`, etc.)**: Used locally to access or save user-generated media content within the app.
+*   **LOCAL MEDIA SAVING**: Affirmation mirror video clips are saved directly on-device using Android Scoped Storage (`MediaStore`). The app does not request or require broad read access to your device's photo or video gallery (`READ_MEDIA_IMAGES` or `READ_MEDIA_VIDEO`).
 *   **VIBRATE (`android.permission.VIBRATE`)**: Required for haptic feedback during game interactions, tapping exercises, and urge logging confirmation.
 *   **AD ID (`com.google.android.gms.permission.AD_ID`)**: Used for ad attribution and identifier management where applicable.
 
