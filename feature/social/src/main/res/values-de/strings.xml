@@ -1,0 +1,10 @@
+<resources>
+    <string name="social_chat_title">KI-Support-Freund</string>
+    <string name="supportive_friend">Unterstützender Freund</string>
+    <string name="typing">Schreibt…</string>
+    <string name="online">Online</string>
+    <string name="social_chat_hint">Sprich mit mir…</string>
+    <string name="close">Schließen</string>
+    <string name="back">Zurück</string>
+    <string name="social_send">Senden</string>
+</resources>

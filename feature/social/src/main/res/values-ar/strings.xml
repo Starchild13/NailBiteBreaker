@@ -1,0 +1,10 @@
+<resources>
+    <string name="social_chat_title">صديق الدعم الذكي</string>
+    <string name="supportive_friend">صديق داعم</string>
+    <string name="typing">يكتب الآن…</string>
+    <string name="online">متصل</string>
+    <string name="social_chat_hint">تحدث معي…</string>
+    <string name="close">إغلاق</string>
+    <string name="back">رجوع</string>
+    <string name="social_send">إرسال</string>
+</resources>

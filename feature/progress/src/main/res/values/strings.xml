@@ -1,0 +1,21 @@
+<resources>
+    <string name="progress_title">Progress &amp; History</string>
+    <string name="habit_dashboard_title">Habit Dashboard</string>
+    <string name="doing_amazing">You\'re doing amazing! 🌟</string>
+    <string name="day_streak">DAY STREAK</string>
+    <string name="best">Best</string>
+    <string name="today">Today</string>
+    <string name="weekly_urges">Weekly Urges</string>
+    <string name="total_urges">Total Urges</string>
+    <string name="mastery">Mastery</string>
+    <string name="daily_history">Daily History</string>
+    <string name="reset_history_message">This will clear all your history. Sometimes a clean slate is exactly what\'s needed! ✨</string>
+    <string name="progress_habit_history">Habit History</string>
+    <string name="progress_reset_data">Reset Progress Data</string>
+    <string name="progress_start_fresh">Start Fresh?</string>
+    <string name="progress_reset_message">This will reset all your streaks, urge logs, and history. This action cannot be undone.</string>
+    <string name="cancel">Cancel</string>
+    <string name="reset">Reset</string>
+    <string name="done">Done</string>
+    <string name="back">Back</string>
+</resources>

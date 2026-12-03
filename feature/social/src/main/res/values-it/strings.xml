@@ -1,0 +1,10 @@
+<resources>
+    <string name="social_chat_title">Amico di supporto IA</string>
+    <string name="supportive_friend">Amico di supporto</string>
+    <string name="typing">Sta digitando…</string>
+    <string name="online">Online</string>
+    <string name="social_chat_hint">Parlami…</string>
+    <string name="close">Chiudi</string>
+    <string name="back">Indietro</string>
+    <string name="social_send">Invia</string>
+</resources>

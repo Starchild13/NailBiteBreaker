@@ -1,0 +1,36 @@
+<resources>
+    <string name="mirror_title">Miroir d\'affirmation</string>
+    <string name="mirror_subtitle_active">Miroir en direct actif • Enregistrer et revoir</string>
+    <string name="mirror_subtitle_simulated">Miroir en verre simulé</string>
+    <string name="mirror_saved_clips_title">Clips d\'affirmations enregistrés</string>
+    <string name="mirror_no_clips">Aucun clip d\'affirmation enregistré pour l\'instant.</string>
+    <string name="mirror_record_hint">Appuyez sur \'Enregistrer\' en récitant vos affirmations pour les sauvegarder ici !</string>
+    <string name="mirror_reflect_title">Réfléchir et enregistrer des affirmations</string>
+    <string name="mirror_reflect_desc">Enregistrez-vous en train de réciter des affirmations pour renforcer votre confiance.</string>
+    <string name="mirror_turn_on_camera">Activer la caméra et le micro en direct</string>
+    <string name="mirror_rewatching_clip">Visionnage du clip d\'affirmation</string>
+    <string name="mirror_affirmations">Affirmations</string>
+    <string name="mirror_saved_clips">Clips enregistrés</string>
+    <string name="mirror_record">Enregistrer</string>
+    <string name="mirror_stop">Arrêter</string>
+    <string name="mirror_rewatch">Revoir</string>
+    <string name="mirror_delete">Supprimer</string>
+    <string name="mirror_close">Fermer</string>
+    <string name="mirror_done">Terminé</string>
+    <string name="back">Retour</string>
+    <string name="mirror_reset_filters">Réinitialiser les filtres</string>
+    <string name="mirror_enable_camera">Activer le miroir de caméra</string>
+    <string name="mirror_read_aloud">Lire l\'affirmation à haute voix</string>
+    <string name="mirror_favorite">Affirmation favorite</string>
+    <string name="mirror_shuffle">Mélanger</string>
+    <string name="mirror_prev">Affirmation précédente</string>
+    <string name="mirror_next">Affirmation suivante</string>
+    <string name="mirror_auto_play">Activer la lecture automatique</string>
+    <string name="mirror_live_camera">Activer/désactiver la caméra en direct</string>
+    <string name="mirror_glow_lighting">Éclairage lumineux du miroir</string>
+    <string name="mirror_saved_library">Bibliothèque de clips enregistrés</string>
+    <string name="mirror_rewatch_clip">Revoir le clip</string>
+    <string name="mirror_delete_clip">Supprimer le clip</string>
+    <string name="mirror_camera_on">Caméra activée</string>
+    <string name="mirror_camera_off">Caméra désactivée</string>
+</resources>
