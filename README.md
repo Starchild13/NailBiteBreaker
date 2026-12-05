@@ -69,15 +69,15 @@ NailBiteBreaker features a fully responsive, adaptive Material 3 UI optimized fo
 ### 📱 Phone Layouts
 | Home Dashboard | Coping Tools | Games |
 | :---: | :---: | :---: |
-| ![Phone Home](Phone%20Screen%20shots/home.png) | ![Phone Coping Tools](Phone%20Screen%20shots/coping_tools.png) | ![Phone Games](Phone%20Screen%20shots/games.png) |
+| ![Phone Home](Phone%20Screen%20shots/homescreen.png) | ![Phone Coping Tools](Phone%20Screen%20shots/copingtools.png) | ![Phone Games](Phone%20Screen%20shots/games.png) |
 
 | Habit Dashboard | Milestone Badges | Affirmation Mirror |
 | :---: | :---: | :---: |
-| ![Phone Habit Dashboard](Phone%20Screen%20shots/habit_dashboard.png) | ![Phone Progress](Phone%20Screen%20shots/progress.png) | ![Phone Mirror](Phone%20Screen%20shots/mirror.png) |
+| ![Phone Habit Dashboard](Phone%20Screen%20shots/progress.png) | ![Phone Progress](Phone%20Screen%20shots/badges.png) | ![Phone Mirror](Phone%20Screen%20shots/affirmationmirror.png) |
 
 | Box Breathing | Supportive Friend (AI) | |
 | :---: | :---: | :---: |
-| ![Phone Breathing](Phone%20Screen%20shots/breathing.png) | ![Phone Chat](Phone%20Screen%20shots/chat.png) | |
+| ![Phone Breathing](Phone%20Screen%20shots/breathingexercise.png) | ![Phone Chat](Phone%20Screen%20shots/supportfriend.png) | |
 
 ---
 
